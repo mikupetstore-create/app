@@ -1,0 +1,10 @@
+# Credenciales y variables de entorno
+.env
+*.json
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Carpeta de subidas
+uploads/

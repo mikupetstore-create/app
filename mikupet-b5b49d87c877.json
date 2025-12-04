@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "mikupet",
+  "private_key_id": "b5b49d87c877a82c083a30905ea9061e3dc76f8e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDPo2mdk3E2AOIi\nMD1wn0A+nyk3Vfxvkjp3Ukb/6IGZJ7qmHXzFsMzz7P0ZXgkO5wa/LynI55oB1qyF\nWie+YDMKcqsNZGgYr6a29KGBim3AwvP4QstPivZLLVUN469SertoUOlZVVX+zySo\n0oLTT7fxXaiZC7AI+sCCSqVuYB06PfNqeqo2AtmrOHWMSe3f3VV4/dkqeYhqvC59\n9CjN7JK9rxds/wxiwRhLJHWQDX0PWvG0yS9UYb+qDTXDbbAC/ZvKyvQkgjKb0jls\nmxzUeltibtXr9ZwHTdSwvZkIrExtOvQweEH/nbqzQZUrzXN5Ze7FnsA5K8XBV1CM\nQHNQN1rhAgMBAAECggEABRROGKtnHiNDhOL1ls4jfwCrXEHdifBrnxh/eYJDXNbz\npj2DjE261sb76kliSve4ctf1U4eEXUIGUIEMBriBWSKk1/AWSo/N8gzuED5d2NTA\nDXk7Ul3fsGc6jNteciPj1p1/ltaLQu9n6fwT1JXfNd+k2KEYQGD7cXiAX2DJKD/5\nP9f3+4pyZUPQPg4f1i3E2qoGTYNBNLksiRQ0WmhkI5HwDjN7MMDRqawUKiO5tD1m\n2lNKA+Vx1zPgvqfNxwQUaIXMLPFidAy+j0t7/no+dFRA4ldXXJSuEuFae6F1xUal\nTkzAmpSYIa7Wau1UVW9Y5WLPGDVCw8RqRCPAdDB8cQKBgQD/kHG2A/dzLbTaX9l2\nLVUVg/uuASOtnUxCpYwrtrlqUpW6L+5rtHudT1UvQFtNSgdcM9BUjb6pjdAz9k5x\nj7nbspNwBA53w8RhItZ/HimMIjfGQARql4+E7lqZgY64VbGntsJJaVKMWG/uinOq\nuIUEY+/EP0zQITlEw0e311JS0QKBgQDP/gxf+CGWGf+3vNpam1n8mhlWdZB2hArp\nPXTdJXPNN1whkLFGZKL3tOHfq72CUmiTzQSTpeD0iJuB10EMHo5nXW+fZNsuLLlJ\nKsC1Js2xEbwDIaldHzeYYAEdc2JMIKbMAAYgdFRjiNJ+PQfyDIJKhdGZMzrUr8R1\ni6u9oJrrEQKBgQCF1g5GxOME1Y3dws5ufiUNxHW8VWpq1HKIgIvcpK+LR76Tp+BT\nVUxbQJ2axjhKTJd4KMZUUXrk7ph3bej8vckWjfl6cxVkkQg52nW8Un5tncnZr9Lg\nQ4jsk6qss1WboX0NGL+8lESfrPzJToZuhH1cpD1/Z6sBYDTOlvnrA/9f0QKBgHU/\ncRpodgZ3gX/CJhUNnhyXgdELVPR6WuxAiLBhfHYizvzc5BIaiQO6I9pCpgHhErK+\nz+WrjLRMjd0TysdaMkxyj4n7ANN2wrxMLXXw+eLnbGUXhLHJ9z0eYYKImNDxVxWI\nret9qFSzvHUNUn1QL+JyrUT/bBqZOtZIdfffoXUBAoGAMFMr2uwusBcavFkTLOHB\nrAU+gjvv9+VAl4H3GjRD/wS1NvA7N8eNh4EC452Zhg9gnUfgOdUn9f6xuphIiwE6\nuTVmixWZCk9JlZKblad+Mk6jndLCzhgEcKK+b9Js2dPETCoQogc/CKVUfu3iTvuG\nj+cFkZl1YnSOvhtdllcaol0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "google-cloud-vision-quickstart@mikupet.iam.gserviceaccount.com",
+  "client_id": "107171384105759586494",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/google-cloud-vision-quickstart%40mikupet.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
